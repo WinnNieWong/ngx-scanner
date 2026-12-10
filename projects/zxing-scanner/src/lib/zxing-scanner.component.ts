@@ -22,10 +22,11 @@ import { ResultAndError } from './ResultAndError';
 
 
 @Component({
-  selector: 'zxing-scanner',
-  templateUrl: './zxing-scanner.component.html',
-  styleUrls: ['./zxing-scanner.component.scss'],
-  changeDetection: ChangeDetectionStrategy.OnPush
+    selector: 'zxing-scanner',
+    templateUrl: './zxing-scanner.component.html',
+    styleUrls: ['./zxing-scanner.component.scss'],
+    changeDetection: ChangeDetectionStrategy.OnPush,
+    standalone: false
 })
 export class ZXingScannerComponent implements OnInit, OnDestroy {
 
@@ -577,7 +578,6 @@ export class ZXingScannerComponent implements OnInit, OnDestroy {
       this._scanSubscription?.unsubscribe();
       this._scanSubscription = undefined;
     }
-    this.torchCompatible.next(false);
   }
 
   /**
@@ -743,7 +743,15 @@ export class ZXingScannerComponent implements OnInit, OnDestroy {
         // tells the listener about the error
         this.camerasNotFound.next(err);
         break;
-
+      case 'AbortError':
+        console.warn('@zxing/ngx-scanner', 'It seems that the required permissions have been granted, but something else failed', err);
+        // permissions claimed
+        permission = true;
+        // can't check devices
+        this.hasDevices.next(null);
+        // tells the listener about the error
+        this.camerasNotFound.next(err);
+        break;
       default:
         console.warn('@zxing/ngx-scanner', 'I was not able to define if I have permissions for camera or not.', err);
         // unknown
