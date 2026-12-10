@@ -642,9 +642,15 @@ export class ZXingScannerComponent implements OnInit, OnDestroy {
 
     const matcher = ({ label }) => /back|trás|rear|traseira|environment|ambiente/gi.test(label);
 
+    // macOS Continuity Camera "Desk View" is an overhead, upside-down-looking feed.
+    // Safari lists it as a normal camera (often last), so never autostart on it.
+    const deskViewMatcher = ({ label }) => /desk view/i.test(label);
+    const usable = devices.filter(d => !deskViewMatcher(d));
+    const candidates = usable.length > 0 ? usable : [...devices];
+
     // select the androidMatcher device else the rear camera by default, otherwise take the last camera.
-    const androidMatcherDevice = devices.find(androidMatcher);
-    const device = androidMatcherDevice || devices.find(matcher) || devices.pop();
+    const androidMatcherDevice = candidates.find(androidMatcher);
+    const device = androidMatcherDevice || candidates.find(matcher) || candidates.pop();
 
     if (!device) {
       throw new Error('Impossible to autostart, no input devices available.');
