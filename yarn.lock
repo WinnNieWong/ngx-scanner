@@ -2728,10 +2728,10 @@
   resolved "https://registry.yarnpkg.com/@vitejs/plugin-basic-ssl/-/plugin-basic-ssl-1.1.0.tgz#8b840305a6b48e8764803435ec0c716fa27d3802"
   integrity sha512-wO4Dk/rm8u7RNhOf95ZzcEmC9rYOncYgvq4z3duaJrCgjN8BxAnDVyndanfcJZ0O6XZzHz6Q0hTimxTg8Y9g/A==
 
-"@vnyw/browzer@^0.1.5":
-  version "0.1.5"
-  resolved "https://registry.yarnpkg.com/@vnyw/browzer/-/browzer-0.1.5.tgz#c04964c1e59ce3381142d6dfd3a7c799546e4839"
-  integrity sha512-YvaduIX2Zs6bRZYfmd+K/NViVnMas/DM8jRAA3xjvcwbWrFTFSsNyTLHHrdchpyEFi1TmMny+U7SeIEsCW4W3w==
+"@vnyw/browser@^0.1.6":
+  version "0.1.6"
+  resolved "https://registry.yarnpkg.com/@vnyw/browser/-/browser-0.1.6.tgz#9d8b9aec8c26e86223192a7c2b37524f3b003d54"
+  integrity sha512-GiuqSZg3xPPJa8fIyC+wDg6V8mwLrGAAFsnb3WRynBxLKK01ZOGHJe/IA40DfYcPXNpKeCmrShlU8Ky3ynsCcw==
   optionalDependencies:
     "@zxing/text-encoding" "^0.9.0"
 

@@ -9,7 +9,7 @@ import {
   Output,
   ViewChild
 } from '@angular/core';
-import { BrowserCodeReader } from '@vnyw/browzer';
+import { BrowserCodeReader } from '@vnyw/browser';
 import {
   BarcodeFormat,
   DecodeHintType,
