@@ -3422,10 +3422,10 @@
   resolved "https://registry.npmjs.org/@vitejs/plugin-basic-ssl/-/plugin-basic-ssl-2.3.0.tgz"
   integrity sha512-bdyo8rB3NnQbikdMpHaML9Z1OZPBu6fFOBo+OtxsBlvMJtysWskmBcnbIDhUqgC8tcxNv/a+BcV5U+2nQMm1OQ==
 
-"@vnyw/browser@^0.1.5":
-  version "0.1.6"
-  resolved "https://registry.npmjs.org/@vnyw/browser/-/browser-0.1.6.tgz"
-  integrity sha512-GiuqSZg3xPPJa8fIyC+wDg6V8mwLrGAAFsnb3WRynBxLKK01ZOGHJe/IA40DfYcPXNpKeCmrShlU8Ky3ynsCcw==
+"@vnyw/browser@^0.2.1":
+  version "0.2.1"
+  resolved "https://registry.yarnpkg.com/@vnyw/browser/-/browser-0.2.1.tgz#00b03af8920fbf03a81b234a8f06503971f023e2"
+  integrity sha512-+J1BCFBQAnkjIfb3MzD+Vf1DkrhxIGoBLhpzlxtPqD0AMXl2QDZTUoJaZn9G57Iy1+uw/pYcxuc9yIfitI1BHg==
   optionalDependencies:
     "@zxing/text-encoding" "^0.9.0"
 
@@ -3625,12 +3625,12 @@
   resolved "https://registry.npmjs.org/@yuku-toolchain/types/-/types-0.19.0.tgz"
   integrity sha512-tFkNbsP4WXX9UMUC5syJGdK9dPMLK0PPaIuXCcCYH75sZ8MrebfBZ2XvCILRTw8AgLivSSCfDa4R67iYBDa4Kg==
 
-"@zxing/library@^0.21.3":
-  version "0.21.3"
-  resolved "https://registry.npmjs.org/@zxing/library/-/library-0.21.3.tgz"
-  integrity sha512-hZHqFe2JyH/ZxviJZosZjV+2s6EDSY0O24R+FQmlWZBZXP9IqMo7S3nb3+2LBWxodJQkSurdQGnqE7KXqrYgow==
+"@zxing/library@^0.23.0":
+  version "0.23.0"
+  resolved "https://registry.yarnpkg.com/@zxing/library/-/library-0.23.0.tgz#cc1a341f064b36fc24631cc13797bcd329e36ca7"
+  integrity sha512-6fkkoFwP8CHxl6ugnPsj74PLJgX2iRv5zczGAyt5OBzQgxFhuhF0NCEc4t4OvSr8xAv2MRLlI0Iu9ZGDZQ2urA==
   dependencies:
-    ts-custom-error "^3.2.1"
+    ts-custom-error "^3.3.1"
   optionalDependencies:
     "@zxing/text-encoding" "~0.9.0"
 
@@ -8611,9 +8611,9 @@ trouter@^2.0.1:
   dependencies:
     matchit "^1.0.0"
 
-ts-custom-error@^3.2.1:
+ts-custom-error@^3.3.1:
   version "3.3.1"
-  resolved "https://registry.npmjs.org/ts-custom-error/-/ts-custom-error-3.3.1.tgz"
+  resolved "https://registry.yarnpkg.com/ts-custom-error/-/ts-custom-error-3.3.1.tgz#8bd3c8fc6b8dc8e1cb329267c45200f1e17a65d1"
   integrity sha512-5OX1tzOjxWEgsr/YEUWSuPrQ00deKLh6D7OTWcvNHm12/7QPyRh8SYpyWvA4IZv8H/+GQWQEh/kwo95Q9OVW1A==
 
 ts-morph@^27.0.2:
