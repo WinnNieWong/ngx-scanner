@@ -1,6 +1,6 @@
 {
   "name": "@vnyw/ngx-scanner",
-  "version": "22.0.1",
+  "version": "22.0.2",
   "description": "High-performance Angular barcode scanner component based on ZXing.",
   "homepage": "https://github.com/WinnNieWong/ngx-scanner#readme",
   "private": false,

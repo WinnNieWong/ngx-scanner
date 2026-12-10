@@ -9,7 +9,7 @@ import {
   Output,
   ViewChild
 } from '@angular/core';
-import { BrowserCodeReader } from '@vnyw/browzer';
+import { BrowserCodeReader } from '@vnyw/browser';
 import {
   BarcodeFormat,
   DecodeHintType,
@@ -629,7 +629,7 @@ export class ZXingScannerComponent implements OnInit, OnDestroy {
    */
   private async autostartScanner(devices: MediaDeviceInfo[]): Promise<void> {
     // update android devices to prior select camera 2 0, facing back
-    const androidMatcher = ({ label }) => /camera2 0, facing back/gi.test(label);
+    const androidMatcher = ({ label }: MediaDeviceInfo) => /camera2 0, facing back/gi.test(label);
 
     const matcher = ({ label }: MediaDeviceInfo) => /back|trás|rear|traseira|environment|ambiente/gi.test(label);
 
